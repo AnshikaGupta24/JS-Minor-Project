@@ -57,7 +57,7 @@ Using JavaScript to enable/disable UI elements
 
 ## Preview
 
-
+![](https://github.com/AnshikaGupta24/JS-Minor-Project/blob/main/Screenshot%20(110).png)
 
 ## Contribute
 
